@@ -1,21 +1,6 @@
 {
   "records": [
     {
-      "id": "recwUmvPJDvWSsCbu",
-      "fields": {
-        "Titulo": "The Hunger Games: Sunrise on the Reaping",
-        "FechaOrden": "2026-11-20",
-        "CategoriaEvento": "CINEYTV",
-        "Tipo": "PELICULA",
-        "IMDbURL": "https://boxd.it/NCIM",
-        "Imagen": [
-          {
-            "url": "https://eventos.ajra.es/images/events/attGV8UHZ0fSLu1uL.webp"
-          }
-        ]
-      }
-    },
-    {
       "id": "receGKPIcZMdyg8Hx",
       "fields": {
         "Titulo": "Gran Premio de Las Vegas 2026",
@@ -839,9 +824,9 @@
   ],
   "meta": {
     "source": "airtable",
-    "publishedAt": "2026-11-29T03:36:57.324Z",
-    "revision": "c22afa5338efab487d0c14351a93f3dbd16ac14a1908e57cee16f150ce881387",
-    "syncedAt": "2026-11-29T03:36:57.324Z",
+    "publishedAt": "2026-11-29T13:08:21.550Z",
+    "revision": "0314c768a7223511250ca393a1132d9431791ecb9ff20eb119767f58b1b4db92",
+    "syncedAt": "2026-11-29T13:08:21.550Z",
     "stale": false
   }
 }
