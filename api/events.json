@@ -1,19 +1,6 @@
 {
   "records": [
     {
-      "id": "receGKPIcZMdyg8Hx",
-      "fields": {
-        "Titulo": "Gran Premio de Las Vegas 2026",
-        "FechaOrden": "2026-11-21",
-        "CategoriaEvento": "DEPORTES",
-        "Imagen": [
-          {
-            "url": "https://eventos.ajra.es/images/events/attPvoG6BGj6o7nVh.webp"
-          }
-        ]
-      }
-    },
-    {
       "id": "recmonazTEzD7X9yG",
       "fields": {
         "Titulo": "The Further Mis-Adventures of Cliff Booth",
@@ -824,9 +811,9 @@
   ],
   "meta": {
     "source": "airtable",
-    "publishedAt": "2026-11-30T02:54:29.394Z",
-    "revision": "0314c768a7223511250ca393a1132d9431791ecb9ff20eb119767f58b1b4db92",
-    "syncedAt": "2026-11-30T02:54:29.394Z",
+    "publishedAt": "2026-11-30T13:16:27.839Z",
+    "revision": "255a8dfdf457f6036021e949a525badd4cc7ebf46a769c7f58d9392a56c34be8",
+    "syncedAt": "2026-11-30T13:16:27.839Z",
     "stale": false
   }
 }
