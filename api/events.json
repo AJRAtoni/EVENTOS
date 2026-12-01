@@ -453,7 +453,7 @@
         "CategoriaEvento": "CINEYTV",
         "Imagen": [
           {
-            "url": "https://eventos.ajra.es/images/events/attxhT4HEy2NNjfph.webp"
+            "url": "https://eventos.ajra.es/images/events/attVKGaR1FlrmxRod.webp"
           }
         ]
       }
@@ -811,9 +811,9 @@
   ],
   "meta": {
     "source": "airtable",
-    "publishedAt": "2026-11-30T13:16:27.839Z",
-    "revision": "255a8dfdf457f6036021e949a525badd4cc7ebf46a769c7f58d9392a56c34be8",
-    "syncedAt": "2026-11-30T13:16:27.839Z",
+    "publishedAt": "2026-12-01T04:06:16.465Z",
+    "revision": "2d4faee37bf4586af3f25a4f54d9b585cc4af532d1d1816189091e45c4b6589b",
+    "syncedAt": "2026-12-01T04:06:16.465Z",
     "stale": false
   }
 }
