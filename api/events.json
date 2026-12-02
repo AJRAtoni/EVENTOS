@@ -72,6 +72,19 @@
       }
     },
     {
+      "id": "rec94Y3dihD6wSACf",
+      "fields": {
+        "Titulo": "Tráiler de Spider-Man Beyond the Spider-Verse",
+        "FechaOrden": "2026-12-07",
+        "CategoriaEvento": "CINEYTV",
+        "Imagen": [
+          {
+            "url": "https://eventos.ajra.es/images/events/att0CXa1feY9IQacA.webp"
+          }
+        ]
+      }
+    },
+    {
       "id": "recuXAsQtFbBIkzCT",
       "fields": {
         "Titulo": "The Game Awards 2026",
@@ -811,9 +824,9 @@
   ],
   "meta": {
     "source": "airtable",
-    "publishedAt": "2026-12-01T23:00:38.460Z",
-    "revision": "2d4faee37bf4586af3f25a4f54d9b585cc4af532d1d1816189091e45c4b6589b",
-    "syncedAt": "2026-12-01T23:00:38.460Z",
+    "publishedAt": "2026-12-02T18:26:06.326Z",
+    "revision": "2229a6589b832d7462a6d74ca96e9c074a3801c17ab9a033ab88036697ee94d3",
+    "syncedAt": "2026-12-02T18:26:06.326Z",
     "stale": false
   }
 }
