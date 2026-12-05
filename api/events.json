@@ -1,21 +1,6 @@
 {
   "records": [
     {
-      "id": "recmonazTEzD7X9yG",
-      "fields": {
-        "Titulo": "The Further Mis-Adventures of Cliff Booth",
-        "FechaOrden": "2026-11-26",
-        "CategoriaEvento": "CINEYTV",
-        "Tipo": "PELICULA",
-        "IMDbURL": "https://boxd.it/TZdY",
-        "Imagen": [
-          {
-            "url": "https://eventos.ajra.es/images/events/attlWRWJZOyGzS7Iw.webp"
-          }
-        ]
-      }
-    },
-    {
       "id": "recGp06mOp8oxb2Hf",
       "fields": {
         "Titulo": "Gran Premio de Catar 2026",
@@ -824,9 +809,9 @@
   ],
   "meta": {
     "source": "airtable",
-    "publishedAt": "2026-12-05T02:00:33.046Z",
-    "revision": "2229a6589b832d7462a6d74ca96e9c074a3801c17ab9a033ab88036697ee94d3",
-    "syncedAt": "2026-12-05T02:00:33.046Z",
+    "publishedAt": "2026-12-05T11:04:21.872Z",
+    "revision": "bbe772e40a680199c83736136560b1375590518299d176d885628f1251becaa4",
+    "syncedAt": "2026-12-05T11:04:21.872Z",
     "stale": false
   }
 }
