@@ -1,19 +1,6 @@
 {
   "records": [
     {
-      "id": "recGp06mOp8oxb2Hf",
-      "fields": {
-        "Titulo": "Gran Premio de Catar 2026",
-        "FechaOrden": "2026-11-29",
-        "CategoriaEvento": "DEPORTES",
-        "Imagen": [
-          {
-            "url": "https://eventos.ajra.es/images/events/attqDwnAfT8OEJRHF.webp"
-          }
-        ]
-      }
-    },
-    {
       "id": "recnJcPhYOPPskLfH",
       "fields": {
         "Titulo": "Asterix: The Kingdom of Nubia",
@@ -824,9 +811,9 @@
   ],
   "meta": {
     "source": "airtable",
-    "publishedAt": "2026-12-07T23:42:46.718Z",
-    "revision": "2fd5ba4103d2c6186d41279c6a9e09e67ab3d3ddd84d432956b072ba52424fbf",
-    "syncedAt": "2026-12-07T23:42:46.718Z",
+    "publishedAt": "2026-12-08T10:37:18.354Z",
+    "revision": "4a7898027e1996bf95435a46fb3d82f99181c9d0c1b0f8ac9964aa046a7e2620",
+    "syncedAt": "2026-12-08T10:37:18.354Z",
     "stale": false
   }
 }
