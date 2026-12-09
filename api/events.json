@@ -196,6 +196,7 @@
       "fields": {
         "Titulo": "Neuromancer",
         "FechaOrden": "2027-01-22",
+        "FechaEstrenoTexto": "22 DE ENERO DE 2027",
         "CategoriaEvento": "CINEYTV",
         "Tipo": "SERIE",
         "Imagen": [
@@ -811,9 +812,9 @@
   ],
   "meta": {
     "source": "airtable",
-    "publishedAt": "2026-12-09T07:02:05.910Z",
-    "revision": "4a7898027e1996bf95435a46fb3d82f99181c9d0c1b0f8ac9964aa046a7e2620",
-    "syncedAt": "2026-12-09T07:02:05.910Z",
+    "publishedAt": "2026-12-09T22:42:56.555Z",
+    "revision": "675146eb92c1974a9d78d6bc1af8f9ff6bcfe18e6e5e6caf435ba640473ac616",
+    "syncedAt": "2026-12-09T22:42:56.555Z",
     "stale": false
   }
 }
