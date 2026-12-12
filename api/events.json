@@ -1,21 +1,6 @@
 {
   "records": [
     {
-      "id": "recbeD5Azxlb7a3QX",
-      "fields": {
-        "Titulo": "Monster Hunter Wilds",
-        "FechaOrden": "2026-12-04",
-        "FechaEstrenoTexto": "4 DE DICIEMBRE DE 2026 (EE. UU.) · NINTENDO SWITCH 2",
-        "CategoriaEvento": "VIDEOJUEGOS",
-        "IMDbURL": "https://www.youtube.com/watch?v=bA8HYCvG0W8",
-        "Imagen": [
-          {
-            "url": "https://eventos.ajra.es/images/events/attxYOQKOrTtYcmTT.webp"
-          }
-        ]
-      }
-    },
-    {
       "id": "recEoAHOUlf7hEz8t",
       "fields": {
         "Titulo": "Tesla Optimus en Glide (Battersea Power Station, Londres)",
@@ -797,9 +782,9 @@
   ],
   "meta": {
     "source": "airtable",
-    "publishedAt": "2026-12-11T21:50:41.322Z",
-    "revision": "368fa841b389d6717bd3a4747a575de6e8676101126308d69ad9c128e4df49a8",
-    "syncedAt": "2026-12-11T21:50:41.322Z",
+    "publishedAt": "2026-12-12T11:46:47.289Z",
+    "revision": "e451246831dcfd527da3bee208452c241174655d919de5258b6b2812e4f2c009",
+    "syncedAt": "2026-12-12T11:46:47.289Z",
     "stale": false
   }
 }
