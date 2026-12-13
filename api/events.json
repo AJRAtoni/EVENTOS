@@ -1,21 +1,6 @@
 {
   "records": [
     {
-      "id": "recEoAHOUlf7hEz8t",
-      "fields": {
-        "Titulo": "Tesla Optimus en Glide (Battersea Power Station, Londres)",
-        "FechaOrden": "2026-12-05",
-        "FechaEstrenoTexto": "5-6 DICIEMBRE 2026",
-        "CategoriaEvento": "TECNOLOGIA",
-        "Franquicia": "Tesla",
-        "Imagen": [
-          {
-            "url": "https://eventos.ajra.es/images/events/attdnZWFwDTjxaVDf.webp"
-          }
-        ]
-      }
-    },
-    {
       "id": "recQdinGfomMf7vSA",
       "fields": {
         "Titulo": "Gran Premio de Abu Dabi 2026",
@@ -782,9 +767,9 @@
   ],
   "meta": {
     "source": "airtable",
-    "publishedAt": "2026-12-13T04:11:47.567Z",
-    "revision": "e451246831dcfd527da3bee208452c241174655d919de5258b6b2812e4f2c009",
-    "syncedAt": "2026-12-13T04:11:47.567Z",
+    "publishedAt": "2026-12-13T19:26:06.563Z",
+    "revision": "20738fc7e1273a78c945691bba3059529c454c7ada9d10d21a18ac01c816c0fb",
+    "syncedAt": "2026-12-13T19:26:06.563Z",
     "stale": false
   }
 }
