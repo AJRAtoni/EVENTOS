@@ -1,19 +1,6 @@
 {
   "records": [
     {
-      "id": "recQdinGfomMf7vSA",
-      "fields": {
-        "Titulo": "Gran Premio de Abu Dabi 2026",
-        "FechaOrden": "2026-12-06",
-        "CategoriaEvento": "DEPORTES",
-        "Imagen": [
-          {
-            "url": "https://eventos.ajra.es/images/events/attNzjcEOwN7iSWVb.webp"
-          }
-        ]
-      }
-    },
-    {
       "id": "rec94Y3dihD6wSACf",
       "fields": {
         "Titulo": "Tráiler de Spider-Man Beyond the Spider-Verse",
@@ -767,9 +754,9 @@
   ],
   "meta": {
     "source": "airtable",
-    "publishedAt": "2026-12-13T19:26:06.563Z",
-    "revision": "20738fc7e1273a78c945691bba3059529c454c7ada9d10d21a18ac01c816c0fb",
-    "syncedAt": "2026-12-13T19:26:06.563Z",
+    "publishedAt": "2026-12-14T08:43:32.893Z",
+    "revision": "d3f04a8be25b823b72135ea3c0ae922b982ce103df61a852299837e9aecdd144",
+    "syncedAt": "2026-12-14T08:43:32.893Z",
     "stale": false
   }
 }
