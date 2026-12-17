@@ -151,23 +151,6 @@
       }
     },
     {
-      "id": "recXlvvXKlk0ZyHe7",
-      "fields": {
-        "Titulo": "Creature Commandos: Temporada 2",
-        "FechaOrden": "2027-01-31",
-        "FechaEstrenoTexto": "PROXIMAMENTE",
-        "CategoriaEvento": "CINEYTV",
-        "Tipo": "SERIE",
-        "Franquicia": "DC",
-        "IMDbURL": "https://www.imdb.com/title/tt26545355/episodes/",
-        "Imagen": [
-          {
-            "url": "https://eventos.ajra.es/images/events/attKNOoFaqWaQmBhc.webp"
-          }
-        ]
-      }
-    },
-    {
       "id": "recvm4ypaumxhpPfM",
       "fields": {
         "Titulo": "Blue Beetle",
@@ -429,6 +412,23 @@
         "Imagen": [
           {
             "url": "https://eventos.ajra.es/images/events/attXKLCEi7V6WAsMp.webp"
+          }
+        ]
+      }
+    },
+    {
+      "id": "recXlvvXKlk0ZyHe7",
+      "fields": {
+        "Titulo": "Creature Commandos: Temporada 2",
+        "FechaOrden": "2027-07-02",
+        "FechaEstrenoTexto": "PROXIMAMENTE",
+        "CategoriaEvento": "CINEYTV",
+        "Tipo": "SERIE",
+        "Franquicia": "DC",
+        "IMDbURL": "https://www.imdb.com/title/tt26545355/episodes/",
+        "Imagen": [
+          {
+            "url": "https://eventos.ajra.es/images/events/attKNOoFaqWaQmBhc.webp"
           }
         ]
       }
@@ -741,9 +741,9 @@
   ],
   "meta": {
     "source": "airtable",
-    "publishedAt": "2026-12-17T16:23:41.427Z",
-    "revision": "0cb1c576bd8f6cb9d95f8ad78ddb28fd9e43a0e3f033910d39bfb2ca61263e02",
-    "syncedAt": "2026-12-17T16:23:41.427Z",
+    "publishedAt": "2026-12-17T20:42:53.148Z",
+    "revision": "e0614a8caa29d7cc6d832ee22b2dbe15c8e8be6e016ea5086b1ce9e63dbe20af",
+    "syncedAt": "2026-12-17T20:42:53.148Z",
     "stale": false
   }
 }
