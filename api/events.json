@@ -1,36 +1,6 @@
 {
   "records": [
     {
-      "id": "recuXAsQtFbBIkzCT",
-      "fields": {
-        "Titulo": "The Game Awards 2026",
-        "FechaOrden": "2026-12-10",
-        "FechaEstrenoTexto": "10 DE DICIEMBRE DE 2026 — LOS ÁNGELES",
-        "CategoriaEvento": "VIDEOJUEGOS",
-        "IMDbURL": "https://thegameawards.com/faq",
-        "Imagen": [
-          {
-            "url": "https://eventos.ajra.es/images/events/attT99x2v3Ek93hsO.webp"
-          }
-        ]
-      }
-    },
-    {
-      "id": "rec37zbTamDlA9FwR",
-      "fields": {
-        "Titulo": "Professor Layton and the New World of Steam",
-        "FechaOrden": "2026-12-10",
-        "FechaEstrenoTexto": "10 DE DICIEMBRE DE 2026 (EE. UU.) · NINTENDO SWITCH 2 / NINTENDO SWITCH",
-        "CategoriaEvento": "VIDEOJUEGOS",
-        "IMDbURL": "https://www.layton.jp/jouki/en/",
-        "Imagen": [
-          {
-            "url": "https://eventos.ajra.es/images/events/attzs26Z4FdcnO8kr.webp"
-          }
-        ]
-      }
-    },
-    {
       "id": "rec0jg2qnzxoVQwST",
       "fields": {
         "Titulo": "Avengers: Doomsday",
@@ -741,9 +711,9 @@
   ],
   "meta": {
     "source": "airtable",
-    "publishedAt": "2026-12-18T00:21:04.409Z",
-    "revision": "e0614a8caa29d7cc6d832ee22b2dbe15c8e8be6e016ea5086b1ce9e63dbe20af",
-    "syncedAt": "2026-12-18T00:21:04.409Z",
+    "publishedAt": "2026-12-18T05:48:26.636Z",
+    "revision": "8668fa0c48ef829cc47a037798cfdd861f90a5e8ec7e64d4748245fdd7e8737f",
+    "syncedAt": "2026-12-18T05:48:26.636Z",
     "stale": false
   }
 }
