@@ -1,15 +1,6 @@
 {
   "records": [
     {
-      "id": "recTFoaGNr4X0rNFe",
-      "fields": {
-        "Titulo": "Nintendo Direct: The Legend of Zelda (película)",
-        "FechaOrden": "2026-12-22",
-        "FechaEstrenoTexto": "22 de diciembre de 2026, 15:00 (hora peninsular España)",
-        "CategoriaEvento": "CINEYTV"
-      }
-    },
-    {
       "id": "recdLbq5NDzm69yRU",
       "fields": {
         "Titulo": "Werwulf",
@@ -689,9 +680,9 @@
   ],
   "meta": {
     "source": "airtable",
-    "publishedAt": "2026-12-30T01:29:49.268Z",
-    "revision": "9045e37aff5130691e80fe0a8379f79f8e8f9d8255e52e4ac74401c323a2433a",
-    "syncedAt": "2026-12-30T01:29:49.268Z",
+    "publishedAt": "2026-12-30T08:32:54.265Z",
+    "revision": "7cb286803c2036977fe5c9bf14da62459f0e958c79995560734f04e82ec940bf",
+    "syncedAt": "2026-12-30T08:32:54.265Z",
     "stale": false
   }
 }
