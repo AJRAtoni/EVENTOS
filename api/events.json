@@ -689,9 +689,9 @@
   ],
   "meta": {
     "source": "airtable",
-    "publishedAt": "2027-01-01T18:01:25.608Z",
+    "publishedAt": "2027-01-01T23:59:30.558Z",
     "revision": "8cd2564ed973f05683f57430ca99eb6e713bc639be4b76681b87f04ddb4d2b7d",
-    "syncedAt": "2027-01-01T18:01:25.608Z",
+    "syncedAt": "2027-01-01T23:59:30.558Z",
     "stale": false
   }
 }
