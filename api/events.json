@@ -1,50 +1,6 @@
 {
   "records": [
     {
-      "id": "recdLbq5NDzm69yRU",
-      "fields": {
-        "Titulo": "Werwulf",
-        "FechaOrden": "2026-12-25",
-        "CategoriaEvento": "CINEYTV",
-        "Tipo": "PELICULA",
-        "IMDbURL": "https://boxd.it/SC72",
-        "Imagen": [
-          {
-            "url": "https://eventos.ajra.es/images/events/atta9qWSEJtuK8J5G.webp"
-          }
-        ]
-      }
-    },
-    {
-      "id": "recUjcpS3yFis3u9F",
-      "fields": {
-        "Titulo": "Artificial",
-        "FechaOrden": "2026-12-25",
-        "CategoriaEvento": "CINEYTV",
-        "IMDbURL": "https://www.imdb.com/title/tt37171180/?ref_=ext_shr_lnk",
-        "Imagen": [
-          {
-            "url": "https://eventos.ajra.es/images/events/attkbih6nnBXt4Z3v.webp"
-          }
-        ]
-      }
-    },
-    {
-      "id": "recCFOWaFUpAtpxOX",
-      "fields": {
-        "Titulo": "Jumanji: Open World",
-        "FechaOrden": "2026-12-25",
-        "CategoriaEvento": "CINEYTV",
-        "Tipo": "PELICULA",
-        "IMDbURL": "https://boxd.it/M3cu",
-        "Imagen": [
-          {
-            "url": "https://eventos.ajra.es/images/events/att0cqJ6aBBnrJBmW.webp"
-          }
-        ]
-      }
-    },
-    {
       "id": "rec1u14T8LmMrElju",
       "fields": {
         "Titulo": "🏆 32nd Annual Critics Choice Awards",
@@ -689,9 +645,9 @@
   ],
   "meta": {
     "source": "airtable",
-    "publishedAt": "2027-01-01T23:59:30.558Z",
-    "revision": "8cd2564ed973f05683f57430ca99eb6e713bc639be4b76681b87f04ddb4d2b7d",
-    "syncedAt": "2027-01-01T23:59:30.558Z",
+    "publishedAt": "2027-01-02T05:53:45.569Z",
+    "revision": "aa757eea7d79a0af5edd3ff8921746a7b14cd9f1b580446f938c283e03cde51e",
+    "syncedAt": "2027-01-02T05:53:45.569Z",
     "stale": false
   }
 }
